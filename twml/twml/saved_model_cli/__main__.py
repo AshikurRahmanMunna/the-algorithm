@@ -1,6 +1,7 @@
 """
 This module is responsible for running saved_model_cli.
 """
+import utils.session
 import sys
 
 from tensorflow.python.tools import saved_model_cli
